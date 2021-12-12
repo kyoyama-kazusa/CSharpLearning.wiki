@@ -1,1 +1,1 @@
-Copyright (c) SunnieShine 2021-2022
+版权 2021-2022 (c) SunnieShine 所有。
